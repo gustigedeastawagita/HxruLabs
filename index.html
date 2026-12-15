@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id" data-lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050506">
+    <title>HxruLabs</title>
+    <meta name="description" content="HxruLabs: kumpulan aplikasi kecil dari seorang indie developer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <header class="nav" id="nav">
+      <a class="logo" href="#top" aria-label="HxruLabs"><b>~/</b>hxrulabs<span class="cur"></span></a>
+      <nav class="menu" id="menu">
+        <a class="lk" href="#apps" data-id="Aplikasi" data-en="Apps"></a>
+        <a class="lk" href="#about" data-id="Tentang" data-en="About"></a>
+        <a class="lk" href="#skills" data-id="Skill" data-en="Skills"></a>
+        <a class="lk" href="#contact" data-id="Kontak" data-en="Contact"></a>
+        <a class="gh" data-gh href="https://github.com/gustigedeastawagita" target="_blank" rel="noopener">GitHub ↗</a>
+        <button class="lang" id="langBtn" type="button" aria-label="Ganti bahasa / Switch language"><span data-l="id">ID</span> / <span data-l="en">EN</span></button>
+      </nav>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </header>
+
+    <!-- ================= HOME ================= -->
+    <main id="home" class="wrap">
+      <section class="intro" id="top">
+        <h1 data-id='Tools yang kubuat <span class="hl">karena aku butuh.</span>' data-en='Tools I build <span class="hl">because I need them.</span>'></h1>
+        <p data-id="Kumpulan aplikasi kecil dari HxruLabs. Pilih salah satu di bawah, siapa tahu cocok buatmu juga." data-en="A collection of small apps from HxruLabs. Pick one below, maybe it fits you too."></p>
+      </section>
+
+      <section id="apps">
+        <h2 class="label"><span class="p">$</span> ls ./apps</h2>
+        <div class="apps-wrap"><div class="grid" id="appGrid"></div></div>
+      </section>
+
+      <section id="about" class="sec">
+        <h2 class="label"><span class="p">$</span> cat about.md</h2>
+        <div class="win">
+          <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="fname">about.md</span></div>
+          <div class="wb code">
+            <div class="ln h"><span class="t"># HxruLabs</span></div>
+            <div class="ln"><span class="t">&nbsp;</span></div>
+            <div class="ln"><span class="t" data-id="HxruLabs adalah studio solo. Satu orang, banyak kopi, dan daftar kecil masalah yang ingin kuselesaikan." data-en="HxruLabs is a solo studio. One person, plenty of coffee, and a short list of problems I want to solve."></span></div>
+            <div class="ln"><span class="t" data-id="Aku membuat tools karena aku sendiri butuh. Kalau ternyata berguna buatmu juga, itu bonus." data-en="I build tools because I need them myself. If they turn out useful for you too, that is a bonus."></span></div>
+            <div class="ln"><span class="t">&nbsp;</span></div>
+            <div class="ln h"><span class="t" data-id="## Prinsip" data-en="## Principles"></span></div>
+            <div class="ln c"><span class="t" data-id="- Dibuat solo, dirawat sendiri" data-en="- Built solo, maintained solo"></span></div>
+            <div class="ln c"><span class="t" data-id="- Kecil, cepat, fokus pada satu masalah" data-en="- Small, fast, focused on one problem"></span></div>
+            <div class="ln c"><span class="t" data-id="- Tanpa hype, tanpa janji muluk" data-en="- No hype, no big promises"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="sec">
+        <h2 class="label"><span class="p">$</span> cat skills.json</h2>
+        <div class="skills">
+          <div class="win">
+            <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="fname">languages.json</span></div>
+            <div class="wb"><div class="sk">"languages": [</div>
+              <div class="chips"><span class="chip">C#</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">SQL</span></div>
+            <div class="sk">]</div></div>
+          </div>
+          <div class="win">
+            <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="fname">frontend.json</span></div>
+            <div class="wb"><div class="sk">"frontend": [</div>
+              <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Vanilla JS</span><span class="chip">Tailwind</span><span class="chip">Vite</span></div>
+            <div class="sk">]</div></div>
+          </div>
+          <div class="win">
+            <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="fname">tools.json</span></div>
+            <div class="wb"><div class="sk">"tools": [</div>
+              <div class="chips"><span class="chip">Git</span><span class="chip">VS Code</span><span class="chip">Unity</span></div>
+            <div class="sk">]</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="sec">
+        <div class="cta">
+          <h2 data-id='Punya ide? <span class="hl">Yuk, collab.</span>' data-en='Got an idea? <span class="hl">Let us collab.</span>'></h2>
+          <p data-id="Ada ide tools, bug, atau sekadar mau ngobrol soal kode? Kirim saja pesannya." data-en="Got a tool idea, a bug, or just want to chat about code? Just send a message."></p>
+          <div class="btns">
+            <a class="btn primary" data-mail href="mailto:harugemink@gmail.com?subject=Collab%20HxruLabs" data-id="Ajak Collab" data-en="Let's Collab"></a>
+            <a class="btn" data-gh href="https://github.com/gustigedeastawagita" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" data-donate href="https://saweria.co/hxrulabs" target="_blank" rel="noopener"><span data-id="Donasi" data-en="Donate"></span> ♥</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <div><span class="p">$</span> git commit -m "<span data-id="senang bisa membantu :D" data-en="happy to help :D"></span>"</div>
+        <div>© <span id="yr"></span> HxruLabs</div>
+      </footer>
+    </main>
+
+    <!-- ================= DETAIL ================= -->
+    <main id="detail" class="wrap" hidden></main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
