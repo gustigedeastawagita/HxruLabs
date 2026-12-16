@@ -21,7 +21,7 @@
           { id: 'Bekerja offline', en: 'Works offline' }
         ],
         sreenshots: [''],
-        downloads: [ { t: 'exe', size: '18 MB', url: 'https://github.com/gustigedeastawagita/Wimoo/releases/download/v1.0.0-beta.1/Wimoo-Setup-1.0.0-win-x64.exe' } ],
+        downloads: [ { t: 'exe', size: '102 MB', url: 'https://github.com/gustigedeastawagita/Wimoo/releases/download/v1.0.0-beta.1/Wimoo-Setup-1.0.0-win-x64.exe' } ],
         github: CFG.github + '/Wimoo', issues: CFG.github + '/Wimoo/issues', donate: CFG.donate
       },
       /*'app-two': {
@@ -130,7 +130,7 @@
       const rows = a.downloads.map(d => {
         const t = DL[d.t];
         const label = d.t === 'web' ? 'data-id="Buka" data-en="Open"' : 'data-id="Download" data-en="Download"';
-        return `<div class="row"><div class="info"><div class="pn">${t.n}<span class="ext">${t.x}</span></div><div class="meta2">${esc(a.version)} · ${esc(d.size)}</div></div><a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener" ${label}></a></div>`;
+        return `<div class="row"><div class="info"><div class="pn">${t.n}<span class="ext">${t.x}</span></div><div class="meta2">${esc(a.version)} · ${esc(d.size)}</div></div><a class="btn" href="${esc(d.url)}" ${d.t === 'web' ? 'target="_blank" rel="noopener"' : 'download'} ${label}></a></div>`;
       }).join('');
 
       $('#detail').innerHTML = `
