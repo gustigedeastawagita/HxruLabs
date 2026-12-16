@@ -21,7 +21,7 @@
           { id: 'Bekerja offline', en: 'Works offline' }
         ],
         sreenshots: [''],
-        downloads: [ { t: 'exe', size: '18 MB', url: 'https://example.com/download/app-one.exe' } ],
+        downloads: [ { t: 'exe', size: '18 MB', url: 'https://github.com/gustigedeastawagita/Wimoo/releases/download/v1.0.0-beta.1/Wimoo-Setup-1.0.0-win-x64.exe' } ],
         github: CFG.github + '/Videoboard', issues: CFG.github + '/Videoboard/issues', donate: CFG.donate
       },
       /*'app-two': {
