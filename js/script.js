@@ -22,7 +22,7 @@
         ],
         sreenshots: [''],
         downloads: [ { t: 'exe', size: '18 MB', url: 'https://github.com/gustigedeastawagita/Wimoo/releases/download/v1.0.0-beta.1/Wimoo-Setup-1.0.0-win-x64.exe' } ],
-        github: CFG.github + '/Videoboard', issues: CFG.github + '/Videoboard/issues', donate: CFG.donate
+        github: CFG.github + '/Wimoo', issues: CFG.github + '/Wimoo/issues', donate: CFG.donate
       },
       /*'app-two': {
         name: 'App Two', logo: '&lt;/&gt;', platform: 'Web', version: 'v0.9.2',
